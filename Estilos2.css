@@ -1,0 +1,21 @@
+h1{
+    text-align: center;
+    font-weight: bold;
+    text-decoration: underline;
+    color: red;
+    line-height: 1cm;
+}
+h2{
+    text-align: left;
+    font-weight: bold;
+    font-style: italic;
+    color: green;
+    line-height: 1cm;
+}
+p{
+    text-align: justify;
+    text-indent: 2cm;
+    color: blue;
+    line-height: 1cm;
+    border: 0.5cm solid skyblue;
+}
